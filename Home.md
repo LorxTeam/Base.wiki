@@ -7,11 +7,13 @@ Work with us is so easy!
 First of all write your information in the first part of the base
 Here is an example:
 
+
 `'''
 LorxTeam
 Created: Ent33r
 Date: Feb 20 2020
 '''`
+
 Next, in the second part, write some lines about your plugin that you will develop, in front of:
 
 `Info about plugin:`
