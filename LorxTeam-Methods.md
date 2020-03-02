@@ -9,10 +9,8 @@ Here is an example:
 
 
 `'''
-LorxTeam
-
-Created: Ent33r
-
+LorxTeam\n
+Created: Ent33r\n
 Date: Feb 20 2020
 '''`
 
