@@ -9,9 +9,9 @@ Here is an example:
 
 
 `'''
-LorxTeam
-Created: Ent33r
-Date: Feb 20 2020
+LorxTeam`
+`Created: Ent33r`
+`Date: Feb 20 2020
 '''`
 
 Next, in the second part, write some lines about your plugin that you will develop, in front of:
@@ -28,6 +28,7 @@ You can import your required modules and classes from telegram library separatel
 
 In the fourth part, you should put your plugin method under the `#Start of your methods plugin`.
 NOTE that using `@run_async` is necessary, because we're going to have a fast and powerful bot!
+
 read more about [run_async](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Performance-Optimizations)
 
 And last part:
