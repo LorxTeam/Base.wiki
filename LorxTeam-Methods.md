@@ -1,4 +1,4 @@
-Welcome to our wiki team!
+**Welcome to our wiki team!**
 
 Here you will learn how to coding with our team!
 If you want to join in our team, contact us => [Ent33r](https://t.me/Ent33r)
@@ -9,9 +9,11 @@ Here is an example:
 
 
 `'''
-LorxTeam`
-`Created: Ent33r`
-`Date: Feb 20 2020
+LorxTeam
+
+Created: Ent33r
+
+Date: Feb 20 2020
 '''`
 
 Next, in the second part, write some lines about your plugin that you will develop, in front of:
@@ -27,7 +29,7 @@ Those are:
 You can import your required modules and classes from telegram library separately with a separate import Or write them in the `#Blank`.
 
 In the fourth part, you should put your plugin method under the `#Start of your methods plugin`.
-NOTE that using `@run_async` is necessary, because we're going to have a fast and powerful bot!
+**NOTE** that using `@run_async` is necessary, because we're going to have a fast and powerful bot!
 
 read more about [run_async](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Performance-Optimizations)
 
@@ -41,6 +43,6 @@ The End
 All you need for working with us!
 There is an complete [Example]() for fix problems and understanding better.
 
-Good Luck:)
+**Good Luck:)**
 
 Developed By [Ent33r](https://t.me/Ent33r)
